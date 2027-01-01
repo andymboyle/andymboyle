@@ -13,5 +13,6 @@ I run engineering teams and stay one of the top code contributors on them. Mostl
 - Developer at NBC News / Breaking News, the Chicago Tribune, and The Boston Globe
 - Part of the team that won the 2012 Pulitzer Prize for Breaking News
 - Author of *Adulthood for Beginners* and *Big Problems* (Penguin Random House)
+- Short fiction selected for [*The Best Mystery Stories of the Year 2026*](https://www.simonandschuster.com/books/The-Mysterious-Bookshop-Presents-the-Best-Mystery-Stories-of-the-Year-2026/Tess-Gerritsen/Best-Mystery-Stories/9781613168233), edited by Tess Gerritsen
 
 [LinkedIn](https://www.linkedin.com/in/andyboyle) · [andyboyle.com](https://www.andyboyle.com)
