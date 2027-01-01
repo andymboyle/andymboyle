@@ -9,7 +9,7 @@ I run engineering teams and stay one of the top code contributors on them. Focus
 **Earlier**
 - Head of Infrastructure Engineering at Clockwise: owned infrastructure for the whole engineering org, added GPU capacity for model training and serving, and rebuilt the CI/CD pipeline
 - Director of Product Engineering at the Chicago Sun-Times: led the developers and journalists who built the newsroom's tools, election pages, and data pipelines
-- First engineer at Axios: built the core content platform, then grew and managed the team from zero to eight
+- First engineer at Axios: built the core content platform, then grew and managed the team from zero to eight. Axios later sold for $525 million
 - Developer at NBC News, the Chicago Tribune, and The Boston Globe
 - Part of the team that won the 2012 Pulitzer Prize for Breaking News
 - Author of *Adulthood for Beginners* and *Big Problems* (Penguin Random House)
